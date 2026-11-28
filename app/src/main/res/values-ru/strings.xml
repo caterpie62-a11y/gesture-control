@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Gesture Control</string>
+
+    <!-- Service -->
+    <string name="service_start">ВКЛЮЧИТЬ СЛУЖБУ</string>
+    <string name="service_stop">ВЫКЛЮЧИТЬ СЛУЖБУ</string>
+    <string name="service_status_active">Служба активна</string>
+    <string name="service_status_inactive">Служба не активна</string>
+    <string name="service_tap_hint">Долгое нажатие на кнопку — меню</string>
+
+    <!-- Service Notification -->
+    <string name="service_notification_title">Gesture Control</string>
+    <string name="service_notification_text">Оверлей активен</string>
+    <string name="service_notification_channel_name">Gesture Control</string>
+    <string name="service_notification_channel_description">Требуется для плавающей кнопки</string>
+
+    <!-- Status -->
+    <string name="status_active">Активна</string>
+    <string name="status_inactive">Неактивна</string>
+
+    <!-- Quick Actions -->
+    <string name="quick_permissions">Разрешения</string>
+    <string name="quick_youtube">YouTube</string>
+
+    <!-- Profiles -->
+    <string name="section_profiles">Профили</string>
+    <string name="add_profile">+ Добавить профиль</string>
+    <string name="default_profile">Главный</string>
+    <string name="system_profile">Система</string>
+    <string name="youtube_profile">YouTube</string>
+    <string name="lampa_profile">Lampa</string>
+    <string name="commands_profile">Системные команды</string>
+
+    <!-- Methods -->
+    <string name="method_media_session">MediaSession</string>
+    <string name="method_ui_click">UI Click</string>
+    <string name="method_accessibility">Accessibility Service</string>
+
+    <!-- Menu Buttons -->
+    <string name="action_back">Назад</string>
+    <string name="action_home">Домой</string>
+    <string name="action_play_pause">Play/Pause</string>
+    <string name="action_volume_up">Громкость +</string>
+    <string name="action_volume_down">Громкость −</string>
+    <string name="action_profiles">Профили</string>
+    <string name="action_flashlight">Фонарик</string>
+    <string name="action_screenshot">Скриншот</string>
+    <string name="action_lock">Блокировка</string>
+    <string name="action_notification_panel">Шторка уведомлений</string>
+
+    <!-- Settings -->
+    <string name="settings">Настройки</string>
+    <string name="settings_floating_button">Плавающая кнопка</string>
+    <string name="settings_floating_button_size">Размер</string>
+    <string name="settings_floating_button_icon">Иконка</string>
+    <string name="settings_floating_button_color">Цвет обводки</string>
+    <string name="settings_floating_button_transparency">Прозрачность фона</string>
+    <string name="settings_floating_button_edge_behavior">Поведение у границ</string>
+    <string name="settings_gestures">Жесты</string>
+    <string name="settings_gesture_sensitivity">Чувствительность</string>
+    <string name="settings_gesture_min_length">Мин. длина свайпа</string>
+    <string name="settings_gesture_angle">Угол распознавания</string>
+    <string name="settings_gesture_debounce">Дебаунс (мс)</string>
+    <string name="settings_haptic_feedback">Виброотклик</string>
+    <string name="settings_proximity_sensor">Датчик приближения</string>
+    <string name="settings_blacklist">Чёрный список приложений</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_export">Экспорт профилей</string>
+    <string name="settings_import">Импорт профилей</string>
+    <string name="settings_about">О приложении</string>
+
+    <!-- Haptic modes -->
+    <string name="haptic_standard">Стандартная</string>
+    <string name="haptic_soft">Мягкая</string>
+    <string name="haptic_disabled">Отключена</string>
+
+    <!-- Edge behaviors -->
+    <string name="edge_magnetic">Магнитное прилипание с утапливанием</string>
+    <string name="edge_menu_direction">Динамическое направление открытия меню</string>
+    <string name="edge_auto_margin">Автоматический отступ</string>
+
+    <!-- Permissions -->
+    <string name="permissions_title">Необходимые разрешения</string>
+    <string name="permissions_overlay">Поверх других окон</string>
+    <string name="permissions_overlay_desc">Требуется для плавающей кнопки поверх всех приложений</string>
+    <string name="permissions_accessibility">Служба специальных возможностей</string>
+    <string name="permissions_accessibility_desc">Требуется для распознавания жестов и эмуляции UI</string>
+    <string name="permissions_usage_stats">Доступ к статистике использования</string>
+    <string name="permissions_usage_stats_desc">Требуется для автоматического переключения профилей</string>
+    <string name="permissions_notifications">Доступ к уведомлениям</string>
+    <string name="permissions_notifications_desc">Требуется для foreground service</string>
+    <string name="permissions_write_settings">Запись настроек системы</string>
+    <string name="permissions_write_settings_desc">Требуется для управления яркостью экрана</string>
+    <string name="permissions_proximity">Датчик приближения</string>
+    <string name="permissions_proximity_desc">Требуется для блокировки жестов в кармане (опционально)</string>
+    <string name="permission_grant">Предоставить</string>
+    <string name="permission_denied">Отказано</string>
+    <string name="permission_granted">Предоставлено</string>
+
+    <!-- Sensitivity -->
+    <string name="sensitivity_low">Низкая</string>
+    <string name="sensitivity_medium">Средняя</string>
+    <string name="sensitivity_high">Высокая</string>
+
+    <!-- Usage stats -->
+    <plurals name="used_count">
+        <item quantity="one">Использовано %d раз</item>
+        <item quantity="few">Использовано %d раз</item>
+        <item quantity="many">Использовано %d раз</item>
+        <item quantity="other">Использовано %d раз</item>
+    </plurals>
+
+    <!-- About -->
+    <string name="about_version">Версия %s</string>
+    <string name="about_license">PRO</string>
+    <string name="about_github">GitHub</string>
+    <string name="about_support">Поддержка</string>
+
+    <!-- Overlay -->
+    <string name="overlay_button_description">Плавающая кнопка управления жестами</string>
+    <string name="overlay_gestures_active">Режим жестов активен</string>
+    <string name="overlay_gestures_inactive">Режим жестов неактивен</string>
+
+    <!-- Action Picker -->
+    <string name="action_picker_title">Выберите действие</string>
+    <string name="action_picker_search">Поиск действий...</string>
+    <string name="action_picker_system">Системные</string>
+    <string name="action_picker_media">Медиа</string>
+    <string name="action_picker_navigation">Навигация</string>
+    <string name="action_picker_launch_app">Запуск приложения</string>
+    <string name="action_picker_profiles">Профили</string>
+    <string name="action_picker_cancel">Отмена</string>
+    <string name="action_brightness_up">Яркость +</string>
+    <string name="action_brightness_down">Яркость −</string>
+    <string name="action_flashlight_on">Фонарик вкл</string>
+    <string name="action_flashlight_off">Фонарик выкл</string>
+    <string name="action_screen_lock">Блокировка экрана</string>
+    <string name="action_screenshot">Скриншот</string>
+    <string name="action_notification_panel">Шторка уведомлений</string>
+    <string name="action_quick_settings">Быстрые настройки</string>
+    <string name="action_do_not_disturb">Не беспокоить</string>
+    <string name="action_rotate_screen">Поворот экрана</string>
+    <string name="action_media_play">Воспроизвести</string>
+    <string name="action_media_pause">Пауза</string>
+    <string name="action_media_next">Следующий</string>
+    <string name="action_media_previous">Предыдущий</string>
+    <string name="action_media_skip_forward">Перемотка вперёд</string>
+    <string name="action_media_skip_backward">Перемотка назад</string>
+
+    <!-- Macro -->
+    <string name="macro_new">Новый макрос</string>
+    <string name="macro_add_step">+ Добавить шаг</string>
+    <string name="macro_no_steps">Нет шагов. Добавьте действия для создания макроса.</string>
+    <string name="macro_steps_count">Шагов: %d/10</string>
+    <string name="macro_name_label">Название макроса</string>
+    <string name="macro_delay_label">Задержка (мс):</string>
+    <string name="macro_save">Сохранить</string>
+    <string name="macro_cancel">Отмена</string>
+    <string name="macro_delete">Удалить</string>
+    <string name="macro_run">▶ Запустить</string>
+    <string name="macro_running">Выполняется...</string>
+    <string name="macro_error_max_steps">Максимум 10 шагов</string>
+    <string name="macro_error_empty">Макрос должен иметь хотя бы один шаг</string>
+
+    <!-- Жесты (Этап 5) -->
+    <string name="gesture_swipe_left">Свайп влево</string>
+    <string name="gesture_swipe_right">Свайп вправо</string>
+    <string name="gesture_swipe_up">Свайп вверх</string>
+    <string name="gesture_swipe_down">Свайп вниз</string>
+    <string name="gesture_double_tap">Двойной тап</string>
+    <string name="gesture_blind_mode_active">Режим слепых жестов активен</string>
+    <string name="gesture_blind_mode_inactive">Режим слепых жестов неактивен</string>
+    <string name="gesture_sensitive_low">Низкая</string>
+    <string name="gesture_sensitive_medium">Средняя</string>
+    <string name="gesture_sensitive_high">Высокая</string>
+
+    <!-- Системные интеграции (Этап 7) -->
+    <string name="proximity_sensor_enabled">Датчик приближения включён</string>
+    <string name="proximity_sensor_disabled">Датчик приближения выключён</string>
+    <string name="proximity_blocked">Жесты заблокированы датчиком приближения</string>
+    <string name="blacklist_title">Чёрный список приложений</string>
+    <string name="blacklist_description">Приложения, в которых Gesture Control полностью отключается</string>
+    <string name="haptic_feedback_enabled">Виброотклик включён</string>
+    <string name="haptic_feedback_disabled">Виброотклик выключен</string>
+</resources>

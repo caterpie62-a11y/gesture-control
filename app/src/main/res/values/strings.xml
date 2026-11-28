@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Gesture Control</string>
+
+    <!-- Service -->
+    <string name="service_start">START SERVICE</string>
+    <string name="service_stop">STOP SERVICE</string>
+    <string name="service_status_active">Service active</string>
+    <string name="service_status_inactive">Service inactive</string>
+    <string name="service_tap_hint">Long press on button — menu</string>
+
+    <!-- Service Notification -->
+    <string name="service_notification_title">Gesture Control</string>
+    <string name="service_notification_text">Overlay is active</string>
+    <string name="service_notification_channel_name">Gesture Control</string>
+    <string name="service_notification_channel_description">Required for overlay button</string>
+
+    <!-- Status -->
+    <string name="status_active">Active</string>
+    <string name="status_inactive">Inactive</string>
+
+    <!-- Quick Actions -->
+    <string name="quick_permissions">Permissions</string>
+    <string name="quick_youtube">YouTube</string>
+
+    <!-- Profiles -->
+    <string name="section_profiles">Profiles</string>
+    <string name="add_profile">+ Add Profile</string>
+    <string name="default_profile">Default</string>
+    <string name="system_profile">System</string>
+    <string name="youtube_profile">YouTube</string>
+    <string name="lampa_profile">Lampa</string>
+    <string name="commands_profile">Commands</string>
+
+    <!-- Methods -->
+    <string name="method_media_session">MediaSession</string>
+    <string name="method_ui_click">UI Click</string>
+    <string name="method_accessibility">Accessibility Service</string>
+
+    <!-- Menu Buttons -->
+    <string name="action_back">Back</string>
+    <string name="action_home">Home</string>
+    <string name="action_play_pause">Play/Pause</string>
+    <string name="action_volume_up">Volume +</string>
+    <string name="action_volume_down">Volume −</string>
+    <string name="action_profiles">Profiles</string>
+    <string name="action_flashlight">Flashlight</string>
+    <string name="action_screenshot">Screenshot</string>
+    <string name="action_lock">Lock</string>
+    <string name="action_notification_panel">Notification Panel</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="settings_floating_button">Floating Button</string>
+    <string name="settings_floating_button_size">Size</string>
+    <string name="settings_floating_button_icon">Icon</string>
+    <string name="settings_floating_button_color">Border Color</string>
+    <string name="settings_floating_button_transparency">Background Transparency</string>
+    <string name="settings_floating_button_edge_behavior">Edge Behavior</string>
+    <string name="settings_gestures">Gestures</string>
+    <string name="settings_gesture_sensitivity">Sensitivity</string>
+    <string name="settings_gesture_min_length">Minimum Swipe Length</string>
+    <string name="settings_gesture_angle">Recognition Angle</string>
+    <string name="settings_gesture_debounce">Debounce (ms)</string>
+    <string name="settings_haptic_feedback">Haptic Feedback</string>
+    <string name="settings_proximity_sensor">Proximity Sensor</string>
+    <string name="settings_blacklist">Application Blacklist</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_export">Export Profiles</string>
+    <string name="settings_import">Import Profiles</string>
+    <string name="settings_about">About</string>
+
+    <!-- Haptic modes -->
+    <string name="haptic_standard">Standard</string>
+    <string name="haptic_soft">Soft</string>
+    <string name="haptic_disabled">Disabled</string>
+
+    <!-- Edge behaviors -->
+    <string name="edge_magnetic">Magnetic snap with overlap</string>
+    <string name="edge_menu_direction">Dynamic menu direction</string>
+    <string name="edge_auto_margin">Automatic margin</string>
+
+    <!-- Permissions -->
+    <string name="permissions_title">Required Permissions</string>
+    <string name="permissions_overlay">Display over other apps</string>
+    <string name="permissions_overlay_desc">Required for floating button overlay</string>
+    <string name="permissions_accessibility">Accessibility Service</string>
+    <string name="permissions_accessibility_desc">Required for gesture recognition and UI emulation</string>
+    <string name="permissions_usage_stats">Usage Access</string>
+    <string name="permissions_usage_stats_desc">Required for automatic profile switching</string>
+    <string name="permissions_notifications">Notification Access</string>
+    <string name="permissions_notifications_desc">Required for foreground service</string>
+    <string name="permissions_write_settings">Write Settings</string>
+    <string name="permissions_write_settings_desc">Required for screen brightness control</string>
+    <string name="permissions_proximity">Proximity Sensor</string>
+    <string name="permissions_proximity_desc">Required to block gestures when pocketed (optional)</string>
+    <string name="permission_grant">Grant</string>
+    <string name="permission_denied">Denied</string>
+    <string name="permission_granted">Granted</string>
+
+    <!-- Sensitivity -->
+    <string name="sensitivity_low">Low</string>
+    <string name="sensitivity_medium">Medium</string>
+    <string name="sensitivity_high">High</string>
+
+    <!-- Usage stats -->
+    <plurals name="used_count">
+        <item quantity="one">Used %d time</item>
+        <item quantity="few">Used %d times</item>
+        <item quantity="many">Used %d times</item>
+        <item quantity="other">Used %d times</item>
+    </plurals>
+
+    <!-- About -->
+    <string name="about_version">Version %s</string>
+    <string name="about_license">PRO</string>
+    <string name="about_github">GitHub</string>
+    <string name="about_support">Support</string>
+
+    <!-- Overlay -->
+    <string name="overlay_button_description">Floating gesture control button</string>
+    <string name="overlay_gestures_active">Gestures mode active</string>
+    <string name="overlay_gestures_inactive">Gestures mode inactive</string>
+
+    <!-- Action Picker -->
+    <string name="action_picker_title">Select Action</string>
+    <string name="action_picker_search">Search actions...</string>
+    <string name="action_picker_system">System</string>
+    <string name="action_picker_media">Media</string>
+    <string name="action_picker_navigation">Navigation</string>
+    <string name="action_picker_launch_app">Launch App</string>
+    <string name="action_picker_profiles">Profiles</string>
+    <string name="action_picker_cancel">Cancel</string>
+    <string name="action_brightness_up">Brightness Up</string>
+    <string name="action_brightness_down">Brightness Down</string>
+    <string name="action_flashlight_on">Flashlight On</string>
+    <string name="action_flashlight_off">Flashlight Off</string>
+    <string name="action_screen_lock">Lock Screen</string>
+    <string name="action_screenshot">Screenshot</string>
+    <string name="action_notification_panel">Notification Panel</string>
+    <string name="action_quick_settings">Quick Settings</string>
+    <string name="action_do_not_disturb">Do Not Disturb</string>
+    <string name="action_rotate_screen">Rotate Screen</string>
+    <string name="action_media_play">Play</string>
+    <string name="action_media_pause">Pause</string>
+    <string name="action_media_next">Next</string>
+    <string name="action_media_previous">Previous</string>
+    <string name="action_media_skip_forward">Skip Forward</string>
+    <string name="action_media_skip_backward">Skip Backward</string>
+
+    <!-- Macro -->
+    <string name="macro_new">New Macro</string>
+    <string name="macro_add_step">+ Add Step</string>
+    <string name="macro_no_steps">No steps yet. Add actions to create a macro.</string>
+    <string name="macro_steps_count">Steps: %d/10</string>
+    <string name="macro_name_label">Macro Name</string>
+    <string name="macro_delay_label">Delay (ms):</string>
+    <string name="macro_save">Save</string>
+    <string name="macro_cancel">Cancel</string>
+    <string name="macro_delete">Delete</string>
+    <string name="macro_run">▶ Run</string>
+    <string name="macro_running">Running...</string>
+    <string name="macro_error_max_steps">Maximum 10 steps allowed</string>
+    <string name="macro_error_empty">Macro must have at least one step</string>
+
+    <!-- Gestures (Этап 5) -->
+    <string name="gesture_swipe_left">Swipe Left</string>
+    <string name="gesture_swipe_right">Swipe Right</string>
+    <string name="gesture_swipe_up">Swipe Up</string>
+    <string name="gesture_swipe_down">Swipe Down</string>
+    <string name="gesture_double_tap">Double Tap</string>
+    <string name="gesture_blind_mode_active">Blind gestures mode active</string>
+    <string name="gesture_blind_mode_inactive">Blind gestures mode inactive</string>
+    <string name="gesture_sensitive_low">Low</string>
+    <string name="gesture_sensitive_medium">Medium</string>
+    <string name="gesture_sensitive_high">High</string>
+
+    <!-- System Integrations (Этап 7) -->
+    <string name="proximity_sensor_enabled">Proximity sensor enabled</string>
+    <string name="proximity_sensor_disabled">Proximity sensor disabled</string>
+    <string name="proximity_blocked">Gestures blocked by proximity sensor</string>
+    <string name="blacklist_title">Application Blacklist</string>
+    <string name="blacklist_description">Apps where Gesture Control is fully disabled</string>
+    <string name="haptic_feedback_enabled">Haptic feedback enabled</string>
+    <string name="haptic_feedback_disabled">Haptic feedback disabled</string>
+</resources>
